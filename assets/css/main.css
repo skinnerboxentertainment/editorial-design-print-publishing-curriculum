@@ -281,6 +281,8 @@ a:hover { text-decoration: underline; }
 /* ===== Lesson List ===== */
 .lesson-list {
   list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
 }
 
 .lesson-list li {

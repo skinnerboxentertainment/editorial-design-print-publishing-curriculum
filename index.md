@@ -94,25 +94,25 @@ Not a beginner? Jump to your level.
 
 ## All Lessons
 
-<div class="lesson-list">
 {% for stage in site.data.learning_path %}
-  <h3 style="margin: 24px 0 8px; font-size: 16px; color: {{ stage.color }};">{{ stage.icon }} {{ stage.title }} <span style="font-weight:400;color:var(--gray);font-size:13px;">— {{ stage.subtitle }}</span></h3>
-  {% for lesson in stage.lessons %}
-  <li>
-    <span class="lesson-num {% if lesson.number contains 'E' %}exercise{% else %}regular{% endif %}">{{ lesson.number }}</span>
-    <span class="lesson-title">
-      <a href="{{ site.baseurl }}{{ lesson.path }}">{{ lesson.title }}</a>
-      {% if lesson.number contains 'E' %}<span class="badge badge-exercise">exercise</span>{% endif %}
-    </span>
-    <span class="lesson-duration">{{ lesson.duration }}</span>
-  </li>
-  {% endfor %}
+<h3 class="stage-heading" style="margin:24px 0 8px;font-size:16px;color:{{ stage.color }};">{{ stage.icon }} {{ stage.title }} <span style="font-weight:400;color:var(--gray);font-size:13px;">— {{ stage.subtitle }}</span></h3>
+<ul class="lesson-list">
+{% for lesson in stage.lessons %}
+<li>
+  <span class="lesson-num {% if lesson.number contains 'E' %}exercise{% else %}regular{% endif %}">{{ lesson.number }}</span>
+  <span class="lesson-title">
+    <a href="{{ site.baseurl }}{{ lesson.path }}">{{ lesson.title }}</a>
+    {% if lesson.number contains 'E' %}<span class="badge badge-exercise">exercise</span>{% endif %}
+  </span>
+  <span class="lesson-duration">{{ lesson.duration }}</span>
+</li>
 {% endfor %}
-</div>
+</ul>
+{% endfor %}
 
 ## Critical Rule
 
-> Generic guidance is useful for learning, but **the specifications supplied by the actual printer, publisher, or print-on-demand platform always take precedence**. Bleed, safety margins, spine calculations, color profiles, PDF standards, crop marks, and binding requirements vary by provider and product.
+<blockquote>Generic guidance is useful for learning, but <strong>the specifications supplied by the actual printer, publisher, or print-on-demand platform always take precedence</strong>. Bleed, safety margins, spine calculations, color profiles, PDF standards, crop marks, and binding requirements vary by provider and product.</blockquote>
 
 ## Quick Links
 

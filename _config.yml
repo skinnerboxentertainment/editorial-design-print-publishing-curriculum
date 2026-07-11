@@ -8,8 +8,8 @@ repository: skinnerboxentertainment/editorial-design-print-publishing-curriculum
 # Build settings
 markdown: kramdown
 
-# No theme — custom layout
-theme: null
+# Custom layout (no remote theme)
+# Uses _layouts/default.html for all pages
 
 # Default layout for all pages
 defaults:
