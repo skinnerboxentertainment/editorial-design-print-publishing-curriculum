@@ -1,0 +1,37 @@
+name: Validate JSON
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'data/*.json'
+  pull_request:
+    paths:
+      - 'data/*.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          
+      - name: Install dependencies
+        run: npm ci || npm install
+        working-directory: ${{ github.workspace }}
+
+      - name: Validate canonical JSON
+        run: node scripts/validate-json.js data/editorial_design_print_publishing_instructional_system.json
+        working-directory: ${{ github.workspace }}
+
+      - name: Validate JSON syntax of all JSON files
+        run: |
+          echo "Checking JSON files..."
+          for f in $(find . -name "*.json" -not -path "./node_modules/*"); do
+            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" && echo "✓ $f" || echo "✗ $f"
+          done
+        working-directory: ${{ github.workspace }}

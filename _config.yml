@@ -1,0 +1,78 @@
+# GitHub Pages configuration for Editorial Design & Print Publishing Curriculum
+title: Editorial Design & Print Publishing Curriculum
+description: Self-study curriculum for editorial design, typography, grid systems, InDesign, color management, and print production.
+url: "https://oscarroberto.github.io"
+baseurl: "/editorial-design-print-publishing-curriculum"
+repository: oscarroberto/editorial-design-print-publishing-curriculum
+
+# Build settings
+markdown: kramdown
+theme: jekyll-theme-cayman
+
+# Navigation
+nav:
+  - title: Home
+    url: /
+  - title: Curriculum
+    url: /curriculum/
+  - title: Bibliography
+    url: /bibliography/
+  - title: Checklists
+    url: /checklists/
+  - title: Projects
+    url: /projects/
+  - title: Production Guides
+    url: /production-guides/
+  - title: Glossary
+    url: /glossary/
+
+# Collections
+collections_dir: .
+collections:
+  curriculum:
+    output: true
+  bibliography:
+    output: true
+
+defaults:
+  - scope:
+      path: "curriculum"
+    values:
+      layout: default
+      nav_order: 1
+  - scope:
+      path: "bibliography"
+    values:
+      layout: default
+      nav_order: 2
+  - scope:
+      path: "checklists"
+    values:
+      layout: default
+      nav_order: 3
+  - scope:
+      path: "projects"
+    values:
+      layout: default
+      nav_order: 4
+  - scope:
+      path: "production-guides"
+    values:
+      layout: default
+      nav_order: 5
+  - scope:
+      path: "glossary"
+    values:
+      layout: default
+      nav_order: 6
+
+# Exclude from processing
+exclude:
+  - README.md
+  - .gitignore
+  - package.json
+  - scripts/
+  - data/
+  - templates/
+  - node_modules/
+  - vendor/
