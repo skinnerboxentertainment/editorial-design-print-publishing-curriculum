@@ -36,4 +36,4 @@ A comprehensive self-study curriculum covering the full pipeline — from typogr
 
 This is an open, structured learning resource for designers, publishers, and production professionals. It contains curated references, citations, and original instructional content. It does not host copyrighted books or paywalled material.
 
-[View on GitHub](https://github.com/oscarroberto/editorial-design-print-publishing-curriculum)
+[View on GitHub](https://github.com/skinnerboxentertainment/editorial-design-print-publishing-curriculum)

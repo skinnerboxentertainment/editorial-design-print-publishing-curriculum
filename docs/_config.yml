@@ -3,7 +3,7 @@ title: Editorial Design & Print Publishing Curriculum
 description: Self-study curriculum for editorial design, typography, grid systems, InDesign, color management, and print production.
 url: "https://oscarroberto.github.io"
 baseurl: "/editorial-design-print-publishing-curriculum"
-repository: oscarroberto/editorial-design-print-publishing-curriculum
+repository: skinnerboxentertainment/editorial-design-print-publishing-curriculum
 
 # Build settings
 markdown: kramdown

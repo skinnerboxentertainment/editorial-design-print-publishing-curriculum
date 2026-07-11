@@ -51,4 +51,4 @@ This repository contains curated references, citations, and original instruction
 
 ## Contributing
 
-See the [project board](https://github.com/oscarroberto/editorial-design-print-publishing-curriculum/projects) for current work. Pull requests for link verification, additional resources, and curriculum improvements are welcome.
+See the [project board](https://github.com/skinnerboxentertainment/editorial-design-print-publishing-curriculum/projects) for current work. Pull requests for link verification, additional resources, and curriculum improvements are welcome.
