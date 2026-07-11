@@ -77,3 +77,19 @@ Before Stage 5, you should be able to:
 - [ ] Understand the difference between SWOP, GRACoL, and FOGRA standards
 - [ ] Calculate spine width for perfect binding
 - [ ] Verify all preflight criteria before handoff
+
+---
+
+## Teaching Materials
+
+Scripted lesson plans for this stage:
+
+| Session | Topic | Link |
+|---|---|---|
+| Lesson 4.1 | Bleed, Trim & Document Setup | [Teacher Script](../materials/stage-4-print-production/lesson-4-1-bleed-trim-setup.md) |
+| Lesson 4.2 | Color Management Deep Dive | [Teacher Script](../materials/stage-4-print-production/lesson-4-2-color-management.md) |
+| Lesson 4.3 | PDF/X Standards & Export | [Teacher Script](../materials/stage-4-print-production/lesson-4-3-pdf-x-export.md) |
+| Lesson 4.4 | Preflight Mastery | [Teacher Script](../materials/stage-4-print-production/lesson-4-4-preflight-mastery.md) |
+| Lesson 4.5 | Printer Handoff & Proofing | [Teacher Script](../materials/stage-4-print-production/lesson-4-5-printer-handoff.md) |
+
+**Next:** [Stage 5: Professional Refinement](stage-5-professional-refinement.md)

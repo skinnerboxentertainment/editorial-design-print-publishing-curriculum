@@ -80,3 +80,20 @@ Before Stage 3, you should be able to:
 - [ ] Handle missing fonts and links
 - [ ] Export a PDF/X-4 file
 - [ ] Package a document for handoff
+
+---
+
+## Teaching Materials
+
+Scripted lesson plans for this stage:
+
+| Session | Topic | Link |
+|---|---|---|
+| Lesson 2.1 | Document Setup & Interface | [Teacher Script](../materials/stage-2-indesign-mechanics/lesson-2-1-document-setup.md) |
+| Lesson 2.2 | Paragraph Styles & Text | [Teacher Script](../materials/stage-2-indesign-mechanics/lesson-2-2-paragraph-styles.md) |
+| Lesson 2.3 | Parent Pages & Grids | [Teacher Script](../materials/stage-2-indesign-mechanics/lesson-2-3-parent-pages.md) |
+| Lesson 2.4 | Text Threading & Images | [Teacher Script](../materials/stage-2-indesign-mechanics/lesson-2-4-text-and-images.md) |
+| Lesson 2.5 | Preflight, Packaging & Export | [Teacher Script](../materials/stage-2-indesign-mechanics/lesson-2-5-preflight-export.md) |
+| Exercise 2.1 | Style System Planning | [Worksheet](../materials/stage-2-indesign-mechanics/exercise-2-1-style-system-worksheet.md) |
+
+**Next:** [Stage 3: Long-Form Systems](stage-3-long-form-systems.md)

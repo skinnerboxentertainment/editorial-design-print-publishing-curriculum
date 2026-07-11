@@ -55,3 +55,18 @@ Before moving to Stage 2, you should be able to:
 - [ ] Analyze a magazine spread and identify its grid
 - [ ] Create a balanced typographic hierarchy
 - [ ] Recognize common typographic errors (rivers, widows, orphans)
+
+---
+
+## Teaching Materials
+
+Scripted lesson plans for this stage:
+
+| Session | Topic | Link |
+|---|---|---|
+| Lesson 1.1 | Understanding Typography | [Teacher Script](../materials/stage-1-visual-foundations/lesson-1-1-understanding-typography.md) |
+| Lesson 1.2 | Grid Systems | [Teacher Script](../materials/stage-1-visual-foundations/lesson-1-2-grid-systems.md) |
+| Lesson 1.3 | Layout and Composition | [Teacher Script](../materials/stage-1-visual-foundations/lesson-1-3-layout-composition.md) |
+| Exercise 1.1 | Typography Observation | [Worksheet](../materials/stage-1-visual-foundations/exercise-1-1-typography-worksheet.md) |
+
+**Next:** [Stage 2: InDesign Mechanics](stage-2-indesign-mechanics.md)

@@ -56,3 +56,18 @@ Before Stage 4, you should be able to:
 - [ ] Generate a multi-level TOC automatically
 - [ ] Create and update an index
 - [ ] Control orphans and widows at book scale
+
+---
+
+## Teaching Materials
+
+Scripted lesson plans for this stage:
+
+| Session | Topic | Link |
+|---|---|---|
+| Lesson 3.1 | Book Files & Section Management | [Teacher Script](../materials/stage-3-long-form-systems/lesson-3-1-book-files.md) |
+| Lesson 3.2 | Tables of Contents & Indexes | [Teacher Script](../materials/stage-3-long-form-systems/lesson-3-2-toc-indexes.md) |
+| Lesson 3.3 | Footnotes, Endnotes & Cross-Refs | [Teacher Script](../materials/stage-3-long-form-systems/lesson-3-3-footnotes-cross-refs.md) |
+| Lesson 3.4 | Long-Document Typography | [Teacher Script](../materials/stage-3-long-form-systems/lesson-3-4-long-document-typography.md) |
+
+**Next:** [Stage 4: Print Production](stage-4-print-production.md)

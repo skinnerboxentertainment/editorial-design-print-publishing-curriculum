@@ -13,37 +13,66 @@ Generic guidance is useful for learning, but **the specifications supplied by th
 ## Repository Structure
 
 ```
-├── README.md              ← You are here
-├── curriculum/            ← Ordered learning modules (5 stages)
-├── bibliography/          ← Annotated books, articles, and resources
-├── resources/             ← Machine-readable resource records
-├── checklists/            ← Production checklists (setup, typography, images, preflight)
-├── projects/              ← Practice briefs, milestone projects, capstone
-├── production-guides/     ← Print, PDF/X, color, binding, printer-handoff references
-├── templates/             ← Starter templates, worksheets, lesson structures
-├── glossary/              ← Editorial, typography, prepress, and accessibility terms
-├── scripts/               ← Validation, link checking, and content indexing
-├── data/                  ← Canonical JSON source and normalized data
-├── docs/                  ← GitHub Pages static site source
-└── .github/workflows/     ← CI automation
+├── README.md               ← You are here
+├── materials/              ← Scripted lesson plans for teachers & self-learners
+│   ├── stage-1-visual-foundations/
+│   ├── stage-2-indesign-mechanics/
+│   ├── stage-3-long-form-systems/
+│   ├── stage-4-print-production/
+│   └── stage-5-professional-refinement/
+├── curriculum/             ← 5-stage learning sequence with cross-links to materials
+├── bibliography/           ← Annotated books, articles, and resources (200+ entries)
+├── resources/              ← Machine-readable resource records
+├── checklists/             ← Production checklists (setup, typography, images, preflight)
+├── projects/               ← Practice briefs, milestone projects, capstone
+├── production-guides/      ← Print, PDF/X, color, binding, printer-handoff
+├── templates/              ← Starter templates, worksheets, lesson structures
+├── glossary/               ← Editorial, typography, prepress, and accessibility terms
+├── scripts/                ← Link checking, JSON validation, content indexing
+├── data/                   ← Canonical JSON source (7275-line instructional blueprint)
+├── docs/                   ← GitHub Pages static site source
+└── .github/workflows/      ← CI: link check, JSON validation, Pages deploy
 ```
+
+## How to Use This Repository
+
+### For Learners (Self-Study)
+
+1. **Pick your path** from the table below
+2. **Start with the teaching materials** (scripted lessons with read-aloud scripts)
+3. **Complete the projects** at the end of each stage
+4. **Use the checklists** during production
+5. **Reference the bibliography** for deeper reading
+
+### For Teachers
+
+1. **Each lesson file** in `materials/` contains a full teacher script you can read aloud
+2. **Exercises and worksheets** are ready to print or distribute
+3. **Projects** have clear evaluation criteria
+4. **Cross-references** connect every resource bidirectionally
 
 ## Learning Paths
 
-| Path | Audience | Starting Point |
-|---|---|---|
-| **Beginner** | New to editorial design | Stage 1 — Visual Foundations |
-| **Intermediate** | Some InDesign experience | Stage 2 — InDesign Mechanics |
-| **Advanced** | Working designers | Stage 3 — Long-Form Systems |
-| **Production Specialist** | Prepress-focused | Stage 4 — Print Production |
-| **Professional Refinement** | Experienced practitioners | Stage 5 — Professional Refinement |
+| Path | Stages | Prerequisites | Start Here |
+|---|---|---|---|
+| 🟢 **Beginner** — New to design | Stages 1 → 2 | None | [Lesson 1.1](materials/stage-1-visual-foundations/lesson-1-1-understanding-typography.md) |
+| 🟡 **Intermediate** — Some InDesign | Stages 2 → 3 | Basic InDesign | [Lesson 2.1](materials/stage-2-indesign-mechanics/lesson-2-1-document-setup.md) |
+| 🔵 **Advanced** — Working designers | Stages 3 → 4 | Long documents | [Lesson 3.1](materials/stage-3-long-form-systems/lesson-3-1-book-files.md) |
+| 🟠 **Production** — Prepress-focused | Stages 4 → 5 | Print basics | [Lesson 4.1](materials/stage-4-print-production/lesson-4-1-bleed-trim-setup.md) |
+| 🔴 **Full Track** — Complete mastery | 1 → 2 → 3 → 4 → 5 | None | [Lesson 1.1](materials/stage-1-visual-foundations/lesson-1-1-understanding-typography.md) |
 
-## Quick Start
+## Quick Navigation
 
-1. Explore the [curriculum](curriculum/) to find your starting stage
-2. Check the [bibliography](bibliography/) for required reading
-3. Use [checklists](checklists/) during production
-4. Start with a [project](projects/) to apply what you learn
+| Where | What You'll Find |
+|---|---|
+| [📖 Teaching Materials](materials/README.md) | Scripted lesson plans for all 5 stages |
+| [📚 Curriculum](curriculum/README.md) | Stage overviews, objectives, reading lists |
+| [📚 Bibliography](bibliography/README.md) | 200+ annotated resources by subject |
+| [✅ Checklists](checklists/README.md) | Production-ready checklists |
+| [🎯 Projects](projects/README.md) | Progressive projects with evaluation criteria |
+| [🔧 Production Guides](production-guides/README.md) | PDF/X, color, printer handoff references |
+| [📖 Glossary](glossary/README.md) | Terminology from A to Z |
+| [🗄 Data](data/README.md) | Canonical JSON source (machine-readable) |
 
 ## License
 

@@ -71,3 +71,20 @@ After the capstone, you should be able to:
 - [ ] Create accessible PDFs
 - [ ] Manage a complete production workflow from manuscript to delivery
 - [ ] Document and package work for professional handoff
+
+---
+
+## Teaching Materials
+
+Scripted lesson plans for this stage:
+
+| Session | Topic | Link |
+|---|---|---|
+| Lesson 5.1 | Classical Typography & Fine Typesetting | [Teacher Script](../materials/stage-5-professional-refinement/lesson-5-1-classical-typography.md) |
+| Lesson 5.2 | Publication Analysis Workshop | [Teacher Script](../materials/stage-5-professional-refinement/lesson-5-2-publication-analysis.md) |
+| Lesson 5.3 | Production Workflow & Documentation | [Teacher Script](../materials/stage-5-professional-refinement/lesson-5-3-production-workflow.md) |
+| Lesson 5.4 | Capstone Planning & Portfolio Review | [Teacher Script](../materials/stage-5-professional-refinement/lesson-5-4-capstone-planning.md) |
+
+---
+
+**Complete your journey with the [Capstone Project](../projects/project-capstone-book.md).**
