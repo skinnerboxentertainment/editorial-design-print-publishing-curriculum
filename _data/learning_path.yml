@@ -1,0 +1,131 @@
+- stage: 1
+  slug: visual-foundations
+  title: "Visual Foundations"
+  subtitle: "Typography, grids, and layout principles"
+  icon: "01"
+  color: "#2ecc71"
+  lessons:
+    - number: 1.1
+      title: "Understanding Typography"
+      path: "/materials/stage-1-visual-foundations/lesson-1-1-understanding-typography"
+      duration: "90 min"
+    - number: 1.2
+      title: "Grid Systems"
+      path: "/materials/stage-1-visual-foundations/lesson-1-2-grid-systems"
+      duration: "90 min"
+    - number: 1.3
+      title: "Layout and Composition"
+      path: "/materials/stage-1-visual-foundations/lesson-1-3-layout-composition"
+      duration: "90 min"
+    - number: 1.E1
+      title: "Typography Observation Worksheet"
+      path: "/materials/stage-1-visual-foundations/exercise-1-1-typography-worksheet"
+      duration: "30 min"
+
+- stage: 2
+  slug: indesign-mechanics
+  title: "InDesign Mechanics"
+  subtitle: "Document setup, styles, export, and preflight"
+  icon: "02"
+  color: "#3498db"
+  lessons:
+    - number: 2.1
+      title: "Document Setup & Interface"
+      path: "/materials/stage-2-indesign-mechanics/lesson-2-1-document-setup"
+      duration: "90 min"
+    - number: 2.2
+      title: "Paragraph Styles & Text Formatting"
+      path: "/materials/stage-2-indesign-mechanics/lesson-2-2-paragraph-styles"
+      duration: "90 min"
+    - number: 2.3
+      title: "Parent Pages, Grids & Guides"
+      path: "/materials/stage-2-indesign-mechanics/lesson-2-3-parent-pages"
+      duration: "90 min"
+    - number: 2.4
+      title: "Text Threading, Images & Layout"
+      path: "/materials/stage-2-indesign-mechanics/lesson-2-4-text-and-images"
+      duration: "90 min"
+    - number: 2.5
+      title: "Preflight, Packaging & PDF Export"
+      path: "/materials/stage-2-indesign-mechanics/lesson-2-5-preflight-export"
+      duration: "90 min"
+    - number: 2.E1
+      title: "Style System Planning Worksheet"
+      path: "/materials/stage-2-indesign-mechanics/exercise-2-1-style-system-worksheet"
+      duration: "30 min"
+
+- stage: 3
+  slug: long-form-systems
+  title: "Long-Form Systems"
+  subtitle: "Book files, TOC, indexes, and cross-references"
+  icon: "03"
+  color: "#9b59b6"
+  lessons:
+    - number: 3.1
+      title: "Book Files & Section Management"
+      path: "/materials/stage-3-long-form-systems/lesson-3-1-book-files"
+      duration: "90 min"
+    - number: 3.2
+      title: "Tables of Contents & Indexes"
+      path: "/materials/stage-3-long-form-systems/lesson-3-2-toc-indexes"
+      duration: "90 min"
+    - number: 3.3
+      title: "Footnotes, Endnotes & Cross-References"
+      path: "/materials/stage-3-long-form-systems/lesson-3-3-footnotes-cross-refs"
+      duration: "90 min"
+    - number: 3.4
+      title: "Long-Document Typography & Consistency"
+      path: "/materials/stage-3-long-form-systems/lesson-3-4-long-document-typography"
+      duration: "90 min"
+
+- stage: 4
+  slug: print-production
+  title: "Print Production"
+  subtitle: "Bleed, color management, PDF/X, preflight, handoff"
+  icon: "04"
+  color: "#e74c3c"
+  lessons:
+    - number: 4.1
+      title: "Bleed, Trim & Document Setup for Print"
+      path: "/materials/stage-4-print-production/lesson-4-1-bleed-trim-setup"
+      duration: "90 min"
+    - number: 4.2
+      title: "Color Management Deep Dive"
+      path: "/materials/stage-4-print-production/lesson-4-2-color-management"
+      duration: "90 min"
+    - number: 4.3
+      title: "PDF/X Standards & Export"
+      path: "/materials/stage-4-print-production/lesson-4-3-pdf-x-export"
+      duration: "90 min"
+    - number: 4.4
+      title: "Preflight Mastery"
+      path: "/materials/stage-4-print-production/lesson-4-4-preflight-mastery"
+      duration: "90 min"
+    - number: 4.5
+      title: "Printer Handoff & Physical Proofing"
+      path: "/materials/stage-4-print-production/lesson-4-5-printer-handoff"
+      duration: "90 min"
+
+- stage: 5
+  slug: professional-refinement
+  title: "Professional Refinement"
+  subtitle: "Classical typography, publication analysis, capstone"
+  icon: "05"
+  color: "#f39c12"
+  lessons:
+    - number: 5.1
+      title: "Classical Typography & Fine Typesetting"
+      path: "/materials/stage-5-professional-refinement/lesson-5-1-classical-typography"
+      duration: "90 min"
+    - number: 5.2
+      title: "Publication Analysis Workshop"
+      path: "/materials/stage-5-professional-refinement/lesson-5-2-publication-analysis"
+      duration: "120 min"
+    - number: 5.3
+      title: "Production Workflow & Documentation"
+      path: "/materials/stage-5-professional-refinement/lesson-5-3-production-workflow"
+      duration: "90 min"
+    - number: 5.4
+      title: "Capstone Planning & Portfolio Review"
+      path: "/materials/stage-5-professional-refinement/lesson-5-4-capstone-planning"
+      duration: "120 min"

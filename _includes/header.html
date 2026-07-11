@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a href="{{ site.baseurl }}/" class="site-title">Editorial Design Curriculum</a>
+    <nav class="header-nav">
+      <a href="{{ site.baseurl }}/" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
+      <a href="{{ site.baseurl }}/materials/" {% if page.url contains '/materials/' %}class="active"{% endif %}>Learn</a>
+      <a href="{{ site.baseurl }}/curriculum/" {% if page.url contains '/curriculum/' %}class="active"{% endif %}>Curriculum</a>
+      <a href="{{ site.baseurl }}/bibliography/" {% if page.url contains '/bibliography/' %}class="active"{% endif %}>Library</a>
+      <a href="{{ site.baseurl }}/checklists/" {% if page.url contains '/checklists/' %}class="active"{% endif %}>Checklists</a>
+      <a href="{{ site.baseurl }}/projects/" {% if page.url contains '/projects/' %}class="active"{% endif %}>Projects</a>
+      <a href="{{ site.baseurl }}/production-guides/" {% if page.url contains '/production-guides/' %}class="active"{% endif %}>Guides</a>
+      <a href="{{ site.baseurl }}/glossary/" {% if page.url contains '/glossary/' %}class="active"{% endif %}>Glossary</a>
+    </nav>
+  </div>
+</header>
